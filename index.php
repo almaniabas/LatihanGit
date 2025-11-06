@@ -10,6 +10,7 @@
 <body>
     <?php
     echo "Hello, World!";
+    echo "Ini adalah latihan Git.";
     ?>
 </body>
 
